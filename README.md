@@ -1,4 +1,4 @@
-<img width="100%" src="./images/banner.png" alt="Banner do perfil de Vitor Nogueira" />
+<img width="100%" src="./images/banner-vn.png" alt="Banner do perfil de Vitor Nogueira" />
 
 # Olá, sou o Vitor Nogueira 👋
 
