@@ -1,6 +1,6 @@
 <img width="100%" src="./images/banner-vn.png" alt="Banner do perfil de Vitor Nogueira" />
 
-# Olá, sou o Vitor Nogueira 👋
+# Sobre mim
 
 ### Desenvolvedor Full Stack com foco em Node.js, TypeScript, React e Next.js
 
