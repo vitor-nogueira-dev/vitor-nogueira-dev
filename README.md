@@ -1,173 +1,94 @@
-<img width="100%" src="./images/banner-vn.png" alt="Banner do perfil de Vitor Nogueira" />
+<p><img src="./images/capa.svg" width="100%" alt="Primeiro entendo o problema. Depois escrevo o código. Vitor Nogueira, desenvolvedor full stack."></p>
 
-# Sobre mim
+Já fui confeiteiro e tive delivery de doces, então conheço também o lado de quem usa o sistema. Hoje sou desenvolvedor full stack, com **Node.js, TypeScript e React**, e gosto do trabalho inteiro: conversar com quem usa, entender o problema, construir, testar e publicar.
 
-### Desenvolvedor Full Stack com foco em Node.js, TypeScript, React e Next.js
+Procuro vaga remota ou em Juiz de Fora/MG. **[LinkedIn](https://www.linkedin.com/in/vitor-nogueira-dev/)** · **[E-mail](mailto:vleonel96@gmail.com)**
 
-Desenvolvo aplicações web, APIs e produtos SaaS, participando desde a definição da arquitetura até a implementação, integração e evolução das funcionalidades.
+## Vitrine
 
-Tenho experiência com sistemas multitenant, integrações com WhatsApp, pagamentos recorrentes, processamento assíncrono, aplicações em tempo real e recursos de Inteligência Artificial.
+Plataforma para pequenos negócios de alimentação venderem por um cardápio com a marca da própria loja. São três partes: o cardápio que o cliente abre, o painel de quem vende e a API que atende várias lojas.
 
-Atualmente, dedico parte do meu trabalho ao desenvolvimento de produtos próprios e soluções para pequenos negócios.
+<p><img src="./images/vitrine.png" width="100%" alt="Cardápio de uma confeitaria de demonstração feito na Vitrine, no computador e no celular"></p>
 
----
+### O caminho de um pedido
 
-## Sobre mim
+<picture>
+  <source media="(max-width: 600px)" srcset="./images/pedido-celular.svg">
+  <img src="./images/pedido.svg" width="100%" alt="O pedido sai do cardápio. A API refaz a conta do preço, confere o estoque e barra pedido repetido. Depois grava no banco, avisa o painel e coloca a mensagem de WhatsApp na fila.">
+</picture>
 
-- 🎓 Cursando Engenharia de Software
-- 💻 Experiência com desenvolvimento frontend e backend
-- ⚙️ Interesse especial por APIs, integrações, automações e arquitetura de produtos SaaS
-- 🧠 Experiência com LLMs, RAG e integrações com Inteligência Artificial
-- 📚 Atuei como instrutor de Back-End Node.js na Trybe
-- 🚀 Atualmente desenvolvendo o MeuImpulso, uma plataforma SaaS para pequenos negócios
+### E quando algo dá errado?
 
----
+**O cliente toca duas vezes em "Enviar".** Cada tentativa leva uma chave única na loja. O segundo envio devolve o mesmo pedido, mesmo se os dois chegarem juntos.
 
-## Tecnologias
+**Duas pessoas querem a última fatia.** O estoque só baixa se ainda houver saldo, na mesma transação que grava o pedido. Uma compra, a outra é avisada.
 
-### Backend
+**O preço muda com a sacola aberta.** O servidor refaz a conta e nunca confia no valor que veio da tela. O cliente vê a diferença e decide se continua.
 
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=node.js&logoColor=339933)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![REST API](https://img.shields.io/badge/REST_API-111827?style=for-the-badge&logo=fastapi&logoColor=009688)
+**O WhatsApp está instável.** A mensagem espera em uma fila e tenta de novo. O pedido já está salvo.
 
-### Frontend
+**A loja escolhe cores que não combinam.** O tema ajusta os textos para manter contraste mínimo de 4,5:1.
 
-![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=next.js&logoColor=FFFFFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwind-css&logoColor=06B6D4)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-111827?style=for-the-badge&logo=shadcnui&logoColor=FFFFFF)
+<sub>Node.js · TypeScript · Express · MongoDB · Redis · RabbitMQ · Socket.io · React · Vite · Tailwind CSS · Docker</sub>
 
-### Bancos de dados e infraestrutura
+Projeto próprio, em desenvolvimento e com código privado. A loja da imagem é uma demonstração. Mostro o sistema funcionando e explico as decisões em uma conversa.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Redis](https://img.shields.io/badge/Redis-111827?style=for-the-badge&logo=redis&logoColor=DC382D)
-![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-111827?style=for-the-badge&logo=rabbitmq&logoColor=FF6600)
+## Atol
 
-### Integrações e ferramentas
+<p><img src="./images/atol.png" width="100%" alt="Atol aberto no macOS: agenda do dia e conversa com o Claude Code"></p>
 
-![Stripe](https://img.shields.io/badge/Stripe-111827?style=for-the-badge&logo=stripe&logoColor=635BFF)
-![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=for-the-badge&logo=openai&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&logo=github-actions&logoColor=2088FF)
+Uma ilha no topo da tela do Mac. Fechada, é uma pílula discreta. Aberta, reúne conversa com IA, tarefas, agenda com Google Meet, timer com valor por hora e financeiro por cliente. A pessoa também cria as próprias ferramentas e automações, e comanda o Claude Code dali.
 
----
+**Não rouba o foco.** A janela aparece sem tirar o cursor do programa em uso. Essa parte é nativa, em Rust.
 
-## Projetos em destaque
+**A IA age com limites.** Cada ação é validada, as delicadas pedem confirmação e o que ela muda pode ser desfeito.
 
-### MeuImpulso
+**Dinheiro não se perde em arredondamento.** Os valores ficam em centavos inteiros, e mudar o preço da hora não altera o que já foi trabalhado.
 
-Plataforma SaaS multitenant desenvolvida para ajudar pequenos negócios a organizar pedidos, produtos, clientes, vendas e operações em um único ambiente.
+<sub>Tauri · Rust · TypeScript · React · Zustand · SQLite · Vitest</sub>
 
-Principais recursos:
+Projeto próprio, que uso no dia a dia. Código privado.
 
-- Gestão de pedidos, produtos, categorias e clientes
-- Cardápio digital público para cada estabelecimento
-- Pedidos e atualizações em tempo real
-- Integração com WhatsApp pela Evolution API
-- Pagamentos e assinaturas recorrentes com Stripe
-- Gestão de promoções, cupons, avaliações, entregas e mesas
-- Controle de planos, limites e permissões
-- Recursos de Inteligência Artificial
-- Arquitetura multitenant com isolamento de dados
+## API Flow
 
-**Tecnologias:** Node.js, TypeScript, React, Next.js, MongoDB, Redis, WebSocket, Stripe e Evolution API.
+<p><img src="./images/api-flow.png" width="100%" alt="API Flow com rotas, controller, service, model e banco de dados ligados em um desenho"></p>
 
-🔗 [Conhecer o MeuImpulso](https://app.meuimpulso.com)
+Gerador visual de APIs. Você liga rotas, regras e banco em um desenho e baixa um zip com o projeto em Node.js e TypeScript, já separado em camadas e com documentação Swagger. Funciona com MongoDB e MySQL.
 
----
+<sub>Next.js · TypeScript · React Flow · Express · MongoDB</sub>
 
-### DinDinZap
+Projeto próprio, com código privado.
 
-Assistente financeiro pessoal integrado ao WhatsApp e também disponível como PWA.
+## IA dentro do produto
 
-O sistema permite registrar receitas e despesas utilizando texto, áudio, imagens de recibos e documentos.
+**DinDinZap**, assistente de finanças pessoais no WhatsApp. A pessoa conta o gasto por texto, áudio ou foto do recibo. O áudio é transcrito, a imagem é lida e o modelo escolhe qual função da API executar. Também envia lembretes e gera relatórios em PDF.
 
-Principais recursos:
+<sub>Node.js · TypeScript · MongoDB · RabbitMQ · OpenAI · Evolution API · Asaas · Next.js</sub>
 
-- Registro de movimentações pelo WhatsApp
-- Processamento de mensagens, áudios e imagens
-- Categorização de gastos com Inteligência Artificial
-- Alertas de vencimentos e compromissos financeiros
-- Orçamentos e limites por categoria
-- Consultas financeiras por período
-- Geração de relatórios em PDF pelo WhatsApp
-- Aplicação PWA para acompanhamento financeiro
-- Arquitetura SaaS multitenant
+**MatchAI**, comparador de currículo e vaga. Primeiro a IA transforma o PDF em dados. Depois compara com a vaga, dá uma nota e mostra as palavras encontradas e as que faltam. Por fim, monta uma nova versão do currículo. Cada etapa responde em um formato fixo, que o sistema consegue ler.
 
-**Tecnologias:** Node.js, TypeScript, Evolution API, OpenAI API, PWA, APIs REST e geração de documentos PDF.
+<sub>Node.js · TypeScript · MongoDB · OpenAI · React · React PDF</sub>
 
-🔗 [Conhecer o DinDinZap](https://lp-dindinzap.vercel.app)
+Os dois são projetos próprios, com código privado.
 
----
+## Código aberto
 
-### FlowNow
+**[rtk-translate](https://github.com/vitor-nogueira-dev/rtk-translate)**, tradução para aplicações React. Mais de 6 mil downloads no [npm](https://www.npmjs.com/package/rtk-translate) desde 2023.
 
-Plataforma SaaS de agentes de atendimento com Inteligência Artificial e integração com múltiplos canais.
+**[persist-pro](https://github.com/vitor-nogueira-dev/persist-pro)**, dados guardados no navegador com um hook de React. Mais de 6 mil downloads no [npm](https://www.npmjs.com/package/persist-pro) desde 2023.
 
-Principais contribuições:
+**[dashboard-template](https://github.com/vitor-nogueira-dev/dashboard-template)**, modelo de painel com Next.js e shadcn/ui. [Ver demonstração](https://dashboard-template-onogueiradev.vercel.app)
 
-- Desenvolvimento de APIs com Node.js, Express e TypeScript
-- Integração com modelos de linguagem
-- Implementação de fluxos de atendimento automatizados
-- Aplicação de técnicas de RAG
-- Processamento assíncrono com RabbitMQ
-- Integração com WhatsApp
-- Armazenamento de dados com MongoDB
+## Onde trabalhei
 
-**Tecnologias:** Node.js, TypeScript, Express, MongoDB, RabbitMQ, Docker, LLMs e RAG.
+**ChatLabel**, 2023 a 2024. Criei mais de 25 integrações para uma plataforma de atendimento. Cada uma era um aplicativo que abria dentro do sistema: o atendente consultava uma cobrança do Asaas, por exemplo, sem sair da conversa. Eu mesmo falava com os clientes para levantar o que precisavam.
 
----
+**Grupo NFA**, 2024. Agentes de IA com LLMs e RAG em uma plataforma de atendimento, com Node.js, React e LangFlow.
 
-### Dashboard Template
+**Trybe**, 2023 a 2024. Instrutor de back-end, em uma das 2 vagas disputadas por mais de 300 alunos. Monitorias ao vivo de Node.js, APIs REST e bancos de dados.
 
-Template open source para criação de dashboards e painéis administrativos modernos.
+Curso Engenharia de Software, com conclusão prevista para dezembro de 2027.
 
-Principais características:
+## Como trabalho com IA
 
-- Estrutura modular e reutilizável
-- Layout responsivo
-- Componentes com shadcn/ui
-- Gerenciamento de estado com Context API
-- Tipagem com TypeScript
-- Interface preparada para produtos SaaS
-
-**Tecnologias:** Next.js, React, TypeScript, Tailwind CSS e shadcn/ui.
-
-🔗 [Ver repositório](https://dashboard-template-onogueiradev.vercel.app/signin)
-
----
-
-## Projetos open source
-
-Também desenvolvi bibliotecas e ferramentas para a comunidade durante minha evolução como desenvolvedor:
-
-- [Persist Pro](https://www.npmjs.com/package/persist-pro) — gerenciamento de dados no localStorage
-- [Rtk Translate](https://www.npmjs.com/package/rtk-translate) — internacionalização para aplicações React
-
-Esses projetos representam parte da minha trajetória de aprendizado e contribuição com o ecossistema JavaScript.
-
----
-
-## GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vitor-nogueira-dev&show_icons=true&hide_title=true&hide_border=true&theme=transparent" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitor-nogueira-dev&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
-
----
-
-## Contato
-
-Estou aberto a oportunidades como Desenvolvedor Backend Node.js, Full Stack ou Frontend React/Next.js.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/vitor-nogueira-dev/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://vitornogueira-portfolio.vercel.app/)
-[![E-mail](https://img.shields.io/badge/E--mail-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:vleonel96@gmail.com)
+Uso agentes, principalmente o Claude Code, para planejar, escrever e revisar código. As regras, as prioridades e a decisão do que entra são minhas, e nada é aceito sem revisão e testes.
